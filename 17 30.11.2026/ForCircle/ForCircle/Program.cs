@@ -8,7 +8,7 @@ namespace ForCircle
             Console.WriteLine("Ring");
 
             double radius;
-            double thickness = 0.9;
+            double thickness = 0.4;
             string symbol = "*";
 
             do
@@ -38,6 +38,13 @@ namespace ForCircle
                 }
                 Console.WriteLine();
             }
+            //ringi ümbermõõt ja pindala vaja välja arvutada
+            double Radius = radius;
+            double Pindala = Math.PI * Radius * Radius;
+            double Perimter = 2 * Math.PI * Radius;
+            Console.WriteLine("Ümbermõõt on " + Perimter.ToString("0.###") + "m");
+            Console.WriteLine("Pindala on " + Pindala.ToString("0.###") + "m");
+
         }
     }
 }
